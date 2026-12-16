@@ -12,6 +12,7 @@
 ## Challenge Question
 ![q4](q4.1.png)
 ![q4](q4.2.png)
+![q4](q4.3.png)
 
 
 ## Challenge Question Script Source code:
