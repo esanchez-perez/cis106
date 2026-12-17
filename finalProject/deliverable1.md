@@ -1,20 +1,33 @@
 ## What is a web server? (In the context of software Ex. Apache)
 A webserver is a software that looks for HTTP or HTTPS request from clients. After listening to the request, it will then send back web pages, files, or any error messages. The browser will perform a DNS lookup, turning a domain name to an IP address. It will then open a connection and sends an HTTP request. After the request, it will send the resources that was asked for or 404 if it won't find anything.
 ![img](webserver.png)
+
+
 ## What are some different web server applications? Include definitions, project’s website/where to download it, which operating system is available for and its latest version.
 - Caddy : is open-source webserver and reverse proxy written in Go. It is best known for enabling HTTPS automatically by default. The operating softwares that run on is Linux, Windows, macOS, and BSD systems.
 Caddyserver: https://caddyserver.com/
+
+
 ![img](caddyserver.jpeg)
+
+
 - Microsoft IIS : is a windows web server used to host websites, web applications, APIs, and services over the internet or private intranet. It will listen for request from browsers, clients, and then will route them to files or app sending back the response. Microsoft IIS host websites and web apps, does file and media transfers, and runs APIs including web services. It can only run on Microsoft Windows. 
 Microsoft IIS: https://www.iis.net/
 - Apache HTTP Server: It is an open-source web server for modern operating systems and is reliable and fast. It accepts incoming HTTP/HTTPS requests from web browsers and delivers web pages, images, and application data back to users. It also does virtual hosting, directory-level configuration, and does Multi-Processing Modules. The operating systems that Apache runs on Linux, macOS, and Microsoft windows.
 Apache HTTP Server: https://httpd.apache.org/
+
 ![img](apachehttp.png)
+
+
 ## What is virtualization?
 Virtualization uses software to create a simulation of a physical computer and its resources such as servers, networks, storage, and operating systems. 
 ## What is virtualbox?
 Oracle VirtualBox is an open-source, free virtualization software that lets users run different OS systems inside virtual machines, on single computer at the same time.
+
+
 ![img](virtualbox.png)
+
+
 ## What is a virtual machine?
 Virtual machines are software-based computers that will run their own OS and applications in its separate space. It behaves as a standalone computer that runs inside a physical computer using some of it's resources. Able to save the virtual machine in its current state and can roll back changes if it breaks or need to go back.
 ## In the context of virtualization, what does host machine and guest machine mean?
